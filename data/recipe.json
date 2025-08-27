@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Masala Omelette",
+    "cuisine": "Indian",
+    "prepMinutes": 12,
+    "tags": ["quick", "protein"],
+    "ingredients": ["2 eggs", "onion", "chili", "salt", "pepper", "oil"],
+    "steps": ["Beat eggs", "Sauté onion/chili", "Cook omelette both sides"]
+  },
+  {
+    "id": 2,
+    "name": "Aglio e Olio",
+    "cuisine": "Italian",
+    "prepMinutes": 15,
+    "tags": ["vegan"],
+    "ingredients": ["spaghetti", "garlic", "olive oil", "chili flakes", "parsley", "salt"],
+    "steps": ["Boil pasta", "Sauté garlic", "Toss with oil & chili", "Finish with parsley"]
+  },
+  {
+    "id": 3,
+    "name": "Veg Stir Fry",
+    "cuisine": "Chinese",
+    "prepMinutes": 18,
+    "tags": ["vegan", "quick"],
+    "ingredients": ["mixed veggies", "soy sauce", "garlic", "oil"],
+    "steps": ["Chop veg", "Stir fry hot", "Add sauce", "Serve"]
+  },
+  {
+    "id": 4,
+    "name": "Paneer Bhurji",
+    "cuisine": "Indian",
+    "prepMinutes": 20,
+    "tags": ["vegetarian", "protein"],
+    "ingredients": ["paneer", "onion", "tomato", "spices", "oil"],
+    "steps": ["Sauté onion", "Add tomato & spices", "Crumble paneer", "Cook & serve"]
+  },
+  {
+    "id": 5,
+    "name": "Taco Bowl",
+    "cuisine": "Mexican",
+    "prepMinutes": 22,
+    "tags": ["gluten-free"],
+    "ingredients": ["rice", "beans", "corn", "salsa", "lettuce"],
+    "steps": ["Cook rice", "Warm beans", "Assemble bowl", "Top with salsa"]
+  },
+  {
+    "id": 6,
+    "name": "Greek Salad",
+    "cuisine": "Greek",
+    "prepMinutes": 10,
+    "tags": ["vegetarian", "quick"],
+    "ingredients": ["cucumber", "tomato", "feta", "olives", "olive oil"],
+    "steps": ["Chop veg", "Dress", "Crumble feta", "Serve"]
+  },
+  {
+    "id": 7,
+    "name": "Shakshuka",
+    "cuisine": "Middle Eastern",
+    "prepMinutes": 25,
+    "tags": ["brunch"],
+    "ingredients": ["eggs", "tomato", "onion", "pepper", "spices"],
+    "steps": ["Sauté veg", "Add tomatoes & spices", "Poach eggs", "Serve"]
+  },
+  {
+    "id": 8,
+    "name": "Avocado Toast",
+    "cuisine": "American",
+    "prepMinutes": 8,
+    "tags": ["quick", "vegetarian"],
+    "ingredients": ["bread", "avocado", "salt", "pepper", "lemon"],
+    "steps": ["Toast bread", "Mash avocado", "Season & spread"]
+  },
+  {
+    "id": 9,
+    "name": "Sushi Rice Bowl",
+    "cuisine": "Japanese",
+    "prepMinutes": 28,
+    "tags": ["gluten-free"],
+    "ingredients": ["rice", "soy sauce", "veg", "nori"],
+    "steps": ["Cook rice", "Slice toppings", "Assemble with sauce"]
+  },
+  {
+    "id": 10,
+    "name": "Hummus Wrap",
+    "cuisine": "Mediterranean",
+    "prepMinutes": 14,
+    "tags": ["vegan"],
+    "ingredients": ["wrap", "hummus", "lettuce", "tomato", "cucumber"],
+    "steps": ["Spread hummus", "Add veg", "Roll & serve"]
+  },
+  {
+    "id": 11,
+    "name": "Tomato Basil Soup",
+    "cuisine": "Italian",
+    "prepMinutes": 30,
+    "tags": ["vegetarian"],
+    "ingredients": ["tomatoes", "onion", "garlic", "basil", "cream (optional)"],
+    "steps": ["Sauté aromatics", "Add tomatoes", "Simmer", "Blend & serve"]
+  },
+  {
+    "id": 12,
+    "name": "Poha",
+    "cuisine": "Indian",
+    "prepMinutes": 15,
+    "tags": ["quick", "vegetarian"],
+    "ingredients": ["poha", "onion", "peanuts", "mustard seeds", "turmeric"],
+    "steps": ["Rinse poha", "Temper spices", "Add onion/peanuts", "Mix poha & serve"]
+  }
+]
